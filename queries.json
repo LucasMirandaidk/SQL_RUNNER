@@ -1,0 +1,34 @@
+[
+  {
+    "nome": "teste",
+    "descricao": "teste",
+    "query": "SELECT TOP (20) [Teste], [Entidade], [Data] FROM [dbo].[TB_Teste] ORDER BY [Data] DESC;",
+    "horario": "15:00",
+    "frequencia": "daily",
+    "ativo": false
+  },
+  {
+    "nome": "8h - Rotina",
+    "descricao": "teste",
+    "query": "",
+    "horario": "08:00",
+    "frequencia": "daily",
+    "ativo": true
+  },
+  {
+    "nome": "8h - Relatórios do Estoque",
+    "descricao": "Relatório de movimentação diário, feito as 8 horas.",
+    "query": "",
+    "horario": "08:00",
+    "frequencia": "daily",
+    "ativo": true
+  },
+  {
+    "nome": "8h - Relatórios de Vendas",
+    "descricao": "Relatório de vendas diário, feito as 8 horas.",
+    "query": "",
+    "horario": "08:00",
+    "frequencia": "daily",
+    "ativo": false
+  }
+]
